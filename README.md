@@ -2,7 +2,7 @@
 
 ## Sobre mim
 🏦 **Analista de Sistemas** no **Banco Original**
-🧪 Automação de Testes | APIs SOAP/REST | Cypress | JavaScript
+🧪 Automação de Testes | APIs SOAP/REST | Cypress | Playwright | JavaScript
 💻 Desenvolvendo sistemas completos com **Node.js**, **React** e **SQLite**
 🎓 Anhanguera Educacional
 
@@ -30,6 +30,7 @@ Sistema PDV completo para pequenos comércios com:
 
 ### QA & Automação
 ![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=flat&logo=cypress&logoColor=white)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ## GitHub Stats
